@@ -1,0 +1,28 @@
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f1d17"><meta name="description" content="植物学研习室：20 个可逐层拆解的植物实验标本与对照。">
+<title>植物学 3D 标本馆</title><link rel="stylesheet" href="./shell.css"><link rel="stylesheet" href="./viewer.css">
+</head><body>
+<header class="lab-rail"><div class="lab-rail-in"><div class="lab-logo" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4 20c7-8 9-12 15-16M7 15C5 7 10 3 20 4c1 9-5 14-13 11Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.45"/></svg></div><div><b>植物学 3D 标本馆</b><small>BOTANY REVIEW LAB</small></div><span class="lab-no">01 / <span id="course-plate">茎横切</span></span></div></header>
+<main class="lab-shell">
+ <p><a class="return-review" href="../">返回植物学复习站首页</a></p>
+ <div class="lab-intro"><div><p class="lab-kicker"><span></span> <b id="course-species">ZEA MAYS / 禾本科</b></p><h1><strong id="course-heading">玉米茎</strong><span>显微解剖</span></h1><p class="lab-instructions"><i id="course-hint">点模型沿原位拆开，跟着考点看切面。</i><span>点连线标注，在标本旁看说明。</span></p></div><div class="lab-scale"><b>染色模拟</b><span>非活体颜色 · 教学剖视 · 各层不共用比例尺</span></div></div>
+ <section class="study-search" id="study-search" aria-label="搜索考点">
+  <label for="study-query">搜索标注与考点</label>
+  <div class="study-input-row"><input id="study-query" type="search" placeholder="输入结构或术语，例如：泡状细胞" autocomplete="off"><button id="study-clear" type="button" hidden>清空</button></div>
+  <p id="study-status" class="study-status" role="status"></p>
+  <div id="study-results" class="study-results"></div>
+  <button id="study-more" class="study-locate" type="button" hidden>显示更多结果</button>
+ </section>
+ <label class="lab-catalog" hidden><span>选实验标本</span><select id="course-specimen" aria-label="选实验标本"></select></label>
+ <div id="maize-viewer" aria-label="玉米茎可拆解三维标本"><div class="lab-loader" role="status">正在加载三维标本…</div></div>
+ <section class="course-photos" aria-labelledby="course-photo-title">
+  <p class="lab-kicker"><span></span> <b>实物对照</b></p><h2 id="course-photo-title">切片实拍对照</h2>
+  <p>对照切片辨认组织的位置、排列和边界。图中注明横切或纵切，染色和比例可能与模型不同。</p>
+  <p id="course-photo-empty" class="study-status">这件标本暂无可核实的对应切片实拍。</p>
+  <div id="course-photo-grid"></div>
+ </section>
+ <details class="lab-reference"><summary>标本依据与染色说明</summary><p>本台 3D 模型依据实验讲义及课件重新建模，不是教材原图或显微摄影。玉米茎对照讲义第 109 页，其他标本的图号在标题栏显示。红色与蓝绿色模拟番红–固绿染色的对比，不代表活体颜色；层级间的放大倍率仅为教学展示。虚线指示拆开前的原位。切面、颜色、放大倍率是为了辨认考试结构，不能拿来测量真标本。</p><p><a href="https://web.biosci.utexas.edu/mauseth/weblab/webchap11stem/11.5-5.htm" rel="noopener" target="_blank">得州大学玉米维管束显微图</a> · <a href="https://commons.wikimedia.org/wiki/File:Monocot_Stem_Closed_Vascular_Bundles_in_Zea_(34877703275).jpg" rel="noopener" target="_blank">Berkshire Community College 400× 切片（CC0）</a> · <a href="https://mmegias.webs2.uvigo.es/02-english/2-organos-v/o-imagenes-grandes/tallo-primario-m.php?tema=w" rel="noopener" target="_blank">维戈大学玉米茎表皮与机械组织显微图</a> · <a href="https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants" rel="noopener" target="_blank">运输机制参考</a></p></details>
+</main>
+<script type="module" src="./course-entry.js"></script>
+</body></html>
