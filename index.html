@@ -850,6 +850,7 @@ function lab(){
   if(labTab==='figures'){
     const groups=figureTools?.pickFigures()||[];
     return intro+section('结构识图',groups.length?tag(groups.length+' 组'):'')+
+      '<article class="panel stack"><h3>水稻根 · 三维横切</h3><p>旋转和拆解标本，对照皮层薄壁组织、内皮层与中柱鞘的位置。</p><div class="actions"><a class="reader-link" href="./rice-root-3d/">打开水稻根 3D 标本</a></div></article>'+
       (figureTools?'<p class="meta figure-intro">先看图上的编号，再点开核对。示意图不计入模拟考试成绩。</p>'+figureTools.renderFigureGroups(groups):
         '<div class="panel">结构图模块暂未加载。如果是在本机，重启最新版项目启动器后刷新即可；其他复习功能可继续使用。</div>');
   }
