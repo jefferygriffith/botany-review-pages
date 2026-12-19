@@ -798,6 +798,7 @@ function topic(){
   const p=readingNavigation(topics(),id);
   if(!p)return head('未找到该知识点');
   const t=p.current.topic,qs=questions().filter(q=>q.topicIds.includes(id));
+  const figures=figureTools?.renderFigureGroups(figureTools.pickFigures(t.id))||'';
   return head(t.title,t.chapterId+' / 阅读小节：'+p.current.section,'Knowledge card')+
     `<div class="panel stack"><div class="chips">${tag(starp(t),'gold')}${tag(t.priorityBasis)}${tag(t.reviewStatus)}${t.explicitExam?tag('明确必考'):''}</div>${list(t.keyPoints)}<div class="actions">${btn('topicQuiz','关联练习 · '+qs.length,id,'primary',!qs.length)}${btn('onecard','主动回忆',id)}${flows[id]?btn('flow','过程排序',id):''}${figures?btn('figureJump','查看结构图'):''}</div><details><summary>来源定位</summary>${sources(t.sources)}</details>${t.commonMistakes?'<p><b>辨析　</b>'+h(t.commonMistakes)+'</p>':''}<label class="block">我的笔记<textarea id="topicNote" placeholder="记录自己的理解">${h(state.notes[id]||'')}</textarea></label>${btn('saveNote','保存笔记',id)}<details><summary>本人订正（保留原文）</summary><textarea id="corr" aria-label="订正内容">${h(state.corrections[id]||'')}</textarea>${btn('correction','保存订正',id)}</details></div>`+
     readingPager(p)+(figures?'<div id="topicFigures" tabindex="-1">'+section('结构识图','<a class="reader-link" href="#lab/figures">查看全部实验图</a>')+figures+'</div>':'')+section('关联题目')+`<div class="panel">${qs.map(q=>`<div class="listrow">${tag(q.type)} ${btn('single',q.stem,q.id,'link')}</div>`).join('')||'此知识点尚无独立练习，可使用记忆卡。'}</div>`;
@@ -816,7 +817,6 @@ function readable(q){if(textAnswer(q))return q.acceptedAnswers.map(a=>a.join(' /
 function inputQ(q,s,locked){const d=s.drafts[q.id],dis=locked?'disabled':'';
  if(subjective(q))return `<label class="block">你的作答<textarea id="essay" ${dis} placeholder="按要点作答，完成后再核对">${h(d||'')}</textarea></label>`;
  if(textAnswer(q))return '<div class="batch">'+(q.acceptedAnswers.length?q.acceptedAnswers:[[]]).map((_,i)=>`<label>第 ${i+1} 空<input class="blank" data-i="${i}" value="${h(d?.[i]||'')}" ${dis} autocomplete="off"></label>`).join('')+'</div>';
-  const figures=figureTools?.renderFigureGroups(figureTools.pickFigures(t.id))||'';
  return '<div class="options">'+q.options.map((o,i)=>`<button data-act="option" data-id="${i}" aria-pressed="${Boolean(d?.includes(i))}" ${dis}><span class="key">${String.fromCharCode(65+i)}</span>${h(o)}</button>`).join('')+'</div>';
 }
 const activeSession=()=>page==='paper'?state.exam:page==='result'?state.history.find(x=>x.token===id)||state.exam:state.practice;
