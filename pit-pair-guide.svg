@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 710 396" role="img" aria-labelledby="head d"><title id="head">单纹孔对与具缘纹孔对比较</title><desc id="d">中间细线是纹孔膜，两侧为相邻细胞。单纹孔壁不形成缘，具缘纹孔的次生壁伸出成为纹孔缘，孔口变窄。</desc>
+<rect width="710" height="396" rx="12" fill="#f4f7ef"/>
+<g font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif" fill="#20392b">
+<text x="26" y="36" font-size="23" font-weight="bold">纹孔对 · 局部剖面</text>
+<g transform="translate(37 73)">
+<text x="49" y="24" font-size="21" font-weight="bold">单纹孔对</text>
+<path d="M52 50 H146 V92 H52Z M52 168 H146 V213 H52Z M154 50 H248 V92 H154Z M154 168 H248 V213 H154Z" fill="#bdae7c" stroke="#635d43" stroke-width="2"/>
+<path d="M145 52 V212 M150 52 V212 M155 52 V212" stroke="#45827b" stroke-width="2"/>
+<text x="100" y="245" font-size="17">两侧孔口不收窄</text>
+</g>
+<g transform="translate(361 73)">
+<text x="49" y="24" font-size="21" font-weight="bold">具缘纹孔对</text>
+<path d="M52 50 H146 V91 Q100 92 94 119 H52Z M52 141 H94 Q100 167 146 169 V213 H52Z M154 50 H248 V119 H206 Q200 92 154 91Z M154 169 Q200 167 206 141 H248 V213 H154Z" fill="#bdae7c" stroke="#635d43" stroke-width="2"/>
+<path d="M145 52 V212 M150 52 V212 M155 52 V212" stroke="#45827b" stroke-width="2"/>
+<text x="72" y="245" font-size="17">次生壁伸出形成缘，孔口较窄</text>
+</g>
+<g font-size="17"><rect x="35" y="333" width="20" height="13" fill="#bdae7c"/><text x="65" y="346">次生壁</text><path d="M152 339 H181" stroke="#45827b" stroke-width="2"/><text x="189" y="347">纹孔膜：两侧初生壁＋胞间层</text>
+<text x="35" y="375">半具缘纹孔对＝左、右两侧一边单纹孔，另一边具缘纹孔。原创示意，不按比例。</text></g>
+</g></svg>

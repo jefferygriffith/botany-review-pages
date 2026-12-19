@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 704 462" role="img" aria-labelledby="title desc">
+<title id="title">模式植物细胞识图</title><desc id="desc">矩圆形细胞壁包着紧贴其内的质膜。大中央液泡占据中部，把细胞质和细胞核挤到细胞边缘。核内有核仁，叶绿体位于细胞质中。</desc>
+<rect width="704" height="462" fill="#f4f7ef"/>
+<g font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif" fill="#1d352a">
+<text x="27" y="36" font-size="23" font-weight="bold">模式植物细胞 · 结构识图</text>
+<path d="M78 64 Q52 70 43 119 L42 342 Q43 391 88 403 L320 414 Q368 413 383 370 L393 132 Q391 82 351 67 Z" fill="#8bab6c" stroke="#3d653e" stroke-width="4"/>
+<path d="M81 77 Q64 84 56 123 L55 340 Q56 381 92 390 L322 400 Q355 400 369 363 L380 135 Q377 94 345 81 Z" fill="#e7ddaa" stroke="#216258" stroke-width="3"/>
+<path d="M145 110 Q199 94 310 109 Q345 112 351 151 L349 319 Q346 363 310 370 L134 366 Q100 362 103 333 L117 262 Q126 231 150 216 Q180 197 169 166 Q162 143 145 110Z" fill="#9ed4cd" stroke="#398b84" stroke-width="4"/>
+<ellipse cx="110" cy="185" rx="39" ry="33" fill="#d297b1" stroke="#82435f" stroke-width="3"/>
+<circle cx="118" cy="185" r="12" fill="#873658"/>
+<g fill="#58884d" stroke="#37643b" stroke-width="2">
+<ellipse cx="91" cy="112" rx="23" ry="10" transform="rotate(20 91 112)"/>
+<ellipse cx="242" cy="94" rx="23" ry="9"/>
+<ellipse cx="367" cy="232" rx="20" ry="8" transform="rotate(91 367 232)"/>
+<ellipse cx="188" cy="384" rx="30" ry="8" transform="rotate(4 188 384)"/>
+</g>
+<g fill="none" stroke="#49685b" stroke-width="1.8">
+<path d="M344 68 L427 64 H458"/><path d="M374 105 L420 110 H458"/>
+<path d="M353 151 L410 164 H458"/><path d="M290 192 L414 210 H458"/>
+<path d="M144 184 L174 219 H399 L435 258 H458"/><path d="M118 185 L163 241 H380 L435 301 H458"/>
+<path d="M365 314 L414 344 H458"/><path d="M190 383 H414 L435 391 H458"/>
+</g>
+<g font-size="19">
+<text x="469" y="70">细胞壁</text><text x="469" y="116">细胞膜（质膜）</text>
+<text x="469" y="170">液泡膜</text><text x="469" y="216">中央液泡</text>
+<text x="469" y="264">细胞核</text><text x="469" y="307">核仁</text>
+<text x="469" y="350">细胞质</text><text x="469" y="397">叶绿体</text>
+</g><text x="28" y="438" fill="#49685b" font-size="15">识图提示：箭头指大腔内部是液泡，指边界才是液泡膜。</text>
+</g></svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 525" role="img" aria-labelledby="heading info"><title id="heading">根尖纵向分区</title><desc id="info">从根尖最前端向上依次为根冠、分生区、伸长区、成熟区。根毛位于成熟区。</desc>
+<rect width="690" height="525" rx="12" fill="#f2f6ed"/>
+<g font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif" fill="#23382e">
+<text x="28" y="39" font-size="25" font-weight="bold">根尖纵向分区</text>
+<g stroke="#4b7558" stroke-width="3" stroke-linejoin="round">
+<path d="M128 75 H236 V166 H128Z" fill="#a7ca93"/>
+<path d="M128 166 H236 Q236 214 225 270 H139 Q128 215 128 166Z" fill="#d7df9e"/>
+<path d="M139 270 H225 Q222 323 202 363 H162 Q141 323 139 270Z" fill="#e8c682"/>
+<path d="M162 363 H202 Q203 387 180 424 Q155 390 162 363Z" fill="#b99278"/>
+</g>
+<g fill="none" stroke="#4b7558" stroke-width="3" stroke-linecap="round">
+<path d="M127 85Q93 69 77 75 M128 106Q97 88 72 99 M128 126Q95 121 79 135 M128 149Q101 137 77 158 M237 86Q255 65 283 74 M237 112Q259 90 282 102 M237 133Q261 116 282 125 M237 152Q264 134 291 145"/>
+<path d="M160 82 V158 M203 82 V158 M155 176 Q157 226 164 260 M208 176 Q206 226 199 260" opacity=".6"/>
+<path d="M145 286H218 M148 304H215 M153 322H210 M159 341H203 M169 279Q170 320 178 357 M193 279Q193 319 185 357" opacity=".65"/>
+</g>
+<g stroke="#5b695c" stroke-width="2" fill="none"><path d="M239 111H323"/><path d="M234 210H323"/><path d="M226 314H323"/><path d="M204 382H323"/></g>
+<g font-size="23" font-weight="bold"><text x="337" y="107">成熟区（分化区）</text><text x="337" y="206">伸长区</text><text x="337" y="310">分生区</text><text x="337" y="377">根冠</text></g>
+<g font-size="17" fill="#425548"><text x="337" y="134">表皮可生根毛；组织分化明显</text><text x="337" y="233">细胞显著拉长，根继续向前生长</text><text x="337" y="337">细胞较小，能不断分裂</text><text x="337" y="404">位于尖端，保护后方分生区</text><text x="29" y="480">顺序题看清方向：从尖端向上先遇到根冠，不是根毛区。</text><text x="29" y="506">原创示意，不按比例；分区界限在实际材料中是渐变的。</text></g>
+</g></svg>
